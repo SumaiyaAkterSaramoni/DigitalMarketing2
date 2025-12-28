@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data-Driven Marketing Architect</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Growth<span>Architect</span></a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#dashboard" class="nav-link"><i class="fas fa-chart-line"></i> Dashboard</a></li>
+                <li><a href="#services" class="nav-link"><i class="fas fa-cogs"></i> Services</a></li>
+                <li><a href="#portfolio" class="nav-link"><i class="fas fa-briefcase"></i> Portfolio</a></li>
+                <li><a href="#testimonials" class="nav-link"><i class="fas fa-comment"></i> Testimonials</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Data-Driven Marketing Architect</h1>
+                <p class="tagline">Building Digital Ecosystems That Deliver 10X ROI</p>
+                <p class="description">I architect comprehensive digital marketing strategies that integrate cutting-edge technology, behavioral psychology, and data science to create sustainable growth engines for premium brands.</p>
+                
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <h3>412%</h3>
+                        <p>Average ROI</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>47</h3>
+                        <p>Clients Served</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>$28M</h3>
+                        <p>Revenue Generated</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>156+</h3>
+                        <p>Campaigns Managed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marketing Dashboard -->
+    <section class="dashboard-section" id="dashboard">
+        <div class="container">
+            <h2 class="section-title">Marketing Performance Dashboard</h2>
+            <p class="section-subtitle">Q3 2023 Performance Metrics</p>
+            
+            <div class="dashboard-container">
+                <div class="dashboard-metrics">
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <h4>CTR</h4>
+                            <div class="trend up">+2%</div>
+                        </div>
+                        <h3>8%</h3>
+                        <p>Click-Through Rate</p>
+                    </div>
+                    
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <h4>CPA</h4>
+                            <div class="trend down">-5%</div>
+                        </div>
+                        <h3>$24</h3>
+                        <p>Cost Per Acquisition</p>
+                    </div>
+                    
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <h4>ROI</h4>
+                            <div class="trend up">+12%</div>
+                        </div>
+                        <h3>412%</h3>
+                        <p>Return on Investment</p>
+                    </div>
+                    
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <h4>Growth</h4>
+                            <div class="trend up">+3%</div>
+                        </div>
+                        <h3>18%</h3>
+                        <p>MoM Growth</p>
+                    </div>
+                </div>
+                
+                <div class="dashboard-chart">
+                    <div class="chart-container">
+                        <canvas id="performanceChart"></canvas>
+                    </div>
+                    <p class="chart-note">Real-time data visualization of marketing campaign performance across channels</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <h2 class="section-title">Strategic Services</h2>
+            <p class="section-subtitle">Comprehensive marketing solutions engineered for maximum impact</p>
+            
+            <div class="services-container">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chess-king"></i>
+                    </div>
+                    <h3>Growth Strategy Architecture</h3>
+                    <p>End-to-end growth framework design that aligns marketing, sales, and product for exponential growth.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> Market Opportunity Analysis</li>
+                        <li><i class="fas fa-check-circle"></i> Customer Journey Mapping</li>
+                        <li><i class="fas fa-check-circle"></i> Multi-Channel Integration</li>
+                        <li><i class="fas fa-check-circle"></i> Predictive Analytics Modeling</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI-Powered Marketing Automation</h3>
+                    <p>Intelligent automation systems that optimize campaigns in real-time using machine learning algorithms.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> Predictive Lead Scoring</li>
+                        <li><i class="fas fa-check-circle"></i> Dynamic Content Personalization</li>
+                        <li><i class="fas fa-check-circle"></i> Automated Bid Management</li>
+                        <li><i class="fas fa-check-circle"></i> Real-time Optimization</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-sitemap"></i>
+                    </div>
+                    <h3>Omnichannel Ecosystem Development</h3>
+                    <p>Seamless integration across all digital touchpoints to create unified customer experiences.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> Cross-Channel Attribution</li>
+                        <li><i class="fas fa-check-circle"></i> Unified Customer Profiles</li>
+                        <li><i class="fas fa-check-circle"></i> Journey Orchestration</li>
+                        <li><i class="fas fa-check-circle"></i> Real-time Data Syncing</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio-section" id="portfolio">
+        <div class="container">
+            <h2 class="section-title">Enterprise Transformations</h2>
+            <p class="section-subtitle">Real-world results from enterprise-level marketing transformations</p>
+            
+            <div class="portfolio-container">
+                <div class="portfolio-card">
+                    <div class="portfolio-header">
+                        <span class="portfolio-category">B2B Technology • $50M ARR</span>
+                        <h3>Global SaaS Platform</h3>
+                    </div>
+                    <div class="portfolio-content">
+                        <h4>The Challenge</h4>
+                        <p>Plateauing growth at $50M ARR with inefficient CAC and low conversion rates across the funnel.</p>
+                        
+                        <h4>The Solution</h4>
+                        <p>Implemented an AI-driven account-based marketing system with predictive lead scoring and automated nurture streams.</p>
+                        
+                        <div class="portfolio-stats">
+                            <div class="portfolio-stat">
+                                <h5>312%</h5>
+                                <p>ROI Increase</p>
+                            </div>
+                            <div class="portfolio-stat">
+                                <h5>67%</h5>
+                                <p>CAC Reduction</p>
+                            </div>
+                            <div class="portfolio-stat">
+                                <h5>$28M</h5>
+                                <p>Incremental Revenue</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-card">
+                    <div class="portfolio-header">
+                        <span class="portfolio-category">Retail • Global Presence</span>
+                        <h3>Luxury E-commerce Brand</h3>
+                    </div>
+                    <div class="portfolio-content">
+                        <h4>The Challenge</h4>
+                        <p>Fragmented customer experience across 8 markets with inconsistent messaging and poor retention.</p>
+                        
+                        <h4>The Solution</h4>
+                        <p>Designed an omnichannel personalization engine using real-time behavioral data and dynamic content.</p>
+                        
+                        <div class="portfolio-stats">
+                            <div class="portfolio-stat">
+                                <h5>4.2x</h5>
+                                <p>LTV Increase</p>
+                            </div>
+                            <div class="portfolio-stat">
+                                <h5>89%</h5>
+                                <p>Retention Rate</p>
+                            </div>
+                            <div class="portfolio-stat">
+                                <h5>240%</h5>
+                                <p>Revenue Growth</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-card">
+                    <div class="portfolio-header">
+                        <span class="portfolio-category">Financial Technology • Series C</span>
+                        <h3>FinTech Unicorn</h3>
+                    </div>
+                    <div class="portfolio-content">
+                        <h4>The Challenge</h4>
+                        <p>Stagnant user acquisition with inefficient ad spend and poor conversion from free to paid tiers.</p>
+                        
+                        <h4>The Solution</h4>
+                        <p>Developed a multi-touch attribution model with automated bidding and personalized onboarding flows.</p>
+                        
+                        <div class="portfolio-stats">
+                            <div class="portfolio-stat">
+                                <h5>8.5x</h5>
+                                <p>ROAS</p>
+                            </div>
+                            <div class="portfolio-stat">
+                                <h5>45%</h5>
+                                <p>Conversion Lift</p>
+                            </div>
+                            <div class="portfolio-stat">
+                                <h5>150K</h5>
+                                <p>New Paid Users</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Executive Testimonials</h2>
+            <p class="section-subtitle">What C-level executives say about working with me</p>
+            
+            <div class="testimonials-container">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The marketing architecture implemented transformed our entire growth engine. We saw a 312% ROI increase within 9 months. This isn't just marketing—it's business transformation."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>James Wilson</h4>
+                        <p>CEO, TechScale Inc.</p>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Working with this strategist was like gaining a competitive advantage. The AI-driven automation reduced our CAC by 67% while improving lead quality exponentially."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Sarah Chen</h4>
+                        <p>CMO, Global Retail Group</p>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The omnichannel ecosystem developed for our brand created a seamless customer experience that increased LTV by 4.2x. This is strategic marketing at its highest level."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Michael Rodriguez</h4>
+                        <p>VP Growth, FinTech Solutions</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Strategic Partnership Inquiry</h2>
+            <p class="section-subtitle">For enterprise-level marketing transformations and CMO advisory services</p>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Connect for Transformation</h3>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Enterprise Inquiries</h4>
+                            <p>strategy@growtharchitect.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Strategy Sessions</h4>
+                            <p>Book a 90-minute deep dive</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Global Headquarters</h4>
+                            <p>New York • London • Singapore</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="inquiryForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Company Name" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="" disabled selected>Service Interest</option>
+                                <option value="strategy">Growth Strategy</option>
+                                <option value="automation">Marketing Automation</option>
+                                <option value="omnichannel">Omnichannel Development</option>
+                                <option value="consulting">CMO Advisory</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Project Details & Goals" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Request Strategy Session</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#" class="logo">Growth<span>Architect</span></a>
+                    <p>Building Digital Ecosystems That Deliver 10X ROI</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#dashboard">Dashboard</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-medium"></i></a>
+                    </div>
+                    <p class="copyright">© 2023 GrowthArchitect. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
